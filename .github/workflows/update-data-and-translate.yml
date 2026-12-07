@@ -2,9 +2,8 @@ name: Update data and translate
 
 on:
   workflow_dispatch: # This allows the workflow to be triggered manually
-  repository_dispatch:
-    # This action can be triggered via Github API webook (see https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#repository_dispatch)
-    types: [fairgnuegen-update-data]
+  schedule:
+    - cron: "0 3 * * *" # Daily at 03:00 UTC
 
 jobs:
   update-data-and-translate:
