@@ -15,7 +15,7 @@ export async function translateViaOpenAi(
 			},
 			method: "POST",
 			body: JSON.stringify({
-				model: "gpt-4o-mini",
+				model: "gpt-6-luna",
 				// https://platform.openai.com/docs/api-reference/chat
 				// seed feature is in Beta. If specified, our system will make a best effort to
 				// sample deterministically, such that repeated requests with the same seed and
